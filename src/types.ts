@@ -42,4 +42,4 @@ export type IconName =
   | "x";
 
 
-export type Gallery = { images: string[]; title: string; index: number };
+export type Gallery = { images: string[]; alts?: string[]; title: string; index: number };

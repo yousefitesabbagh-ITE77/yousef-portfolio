@@ -1,6 +1,7 @@
 import { experience } from "../data/experience";
 import CountUp from "./CountUp";
 import Icon from "./Icon";
+import Training from "./Training";
 
 export default function Experience() {
 
@@ -60,6 +61,7 @@ export default function Experience() {
             </article>
           </div>
         </div>
+        <Training />
       </section>
   );
 }
