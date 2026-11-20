@@ -281,3 +281,8 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible { outline:2px soli
   [data-reveal] { transition:opacity .35s ease; transition-delay:0ms; }
   .expertise-card::before { display:none; }
 }
+
+.services-proof { margin-top: 1.75rem; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; border: 1px solid rgba(255,255,255,.08); border-radius: 1rem; background: #0a1426; padding: 1rem 1.25rem; color: #aab8cc; font-size: .95rem; }
+.services-proof span { font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: #6195ff; }
+.services-proof a { display: inline-flex; align-items: center; gap: .35rem; margin-left: auto; color: #fff; font-weight: 600; }
+.services-proof a:hover { color: #9dbcff; }

@@ -26,6 +26,13 @@ import ustaznaHow from "../assets/projects/ustazna/how.webp";
 import ustaznaRequest from "../assets/projects/ustazna/request.webp";
 import ustaznaTeach from "../assets/projects/ustazna/teach.webp";
 
+import redaHomeIndex from "../assets/projects/reda/home-index.webp";
+import redaFeaturedWork from "../assets/projects/reda/featured-work.webp";
+import redaProjectPage from "../assets/projects/reda/project-page.webp";
+import redaProjectImages from "../assets/projects/reda/project-images.webp";
+import redaNextProject from "../assets/projects/reda/next-project.webp";
+import redaServices from "../assets/projects/reda/services.webp";
+import redaMobile from "../assets/projects/reda/mobile.webp";
 
 import type { Project } from "../types";
 
@@ -117,6 +124,37 @@ export const featuredProjects: Project[] = [
       mawadLandingDetails,
     ],
     badges: [{ label: "Devista Internship MVP · Demo Day" }],
+  },
+  {
+    id: "client-work",
+    title: "Graphic Designer Portfolio",
+    eyebrow: "Client Work · Portfolio Website for a Freelance Designer",
+    badges: [
+      { label: "Client work", highlighted: true },
+      { label: "Live site" },
+    ],
+    summary:
+      "A portfolio website for a freelance graphic designer in Damascus, rebuilt so potential clients can scan the best work in seconds and get in touch on WhatsApp.",
+    points: [
+      "Started from the client's four requests: a hero that felt static, project covers in mismatched sizes, plain service points, and project pages that should feel like Behance.",
+      "Showed static design directions first; the client approved one before any code was written.",
+      "Rebuilt the home page around a dark project index where each cover follows the cursor, and made Behance-style project pages with full-width images, a lightbox, a reading-progress bar and a Next project link.",
+      "Moved the site off Replit into a standalone project deployed on Netlify, then checked all 9 pages, 76 images and a 375px phone width for layout and console errors.",
+    ],
+    tech: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Netlify"],
+    links: [{ label: "Live site", href: "https://reda-murtada.netlify.app/" }],
+    browserUrl: "Client site · Graphic designer",
+    image: redaHomeIndex,
+    gallery: [
+      redaHomeIndex,
+      redaFeaturedWork,
+      redaProjectPage,
+      redaProjectImages,
+      redaNextProject,
+      redaServices,
+      redaMobile,
+    ],
+    note: "Built for a client. The source code is private.",
   },
   {
     title: "TeamFlow",

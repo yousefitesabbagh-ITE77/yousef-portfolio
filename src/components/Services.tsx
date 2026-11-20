@@ -27,6 +27,10 @@ export default function Services() {
           </article>
         ))}
       </div>
+      <p className="services-proof">
+        <span>Recent client work</span> A portfolio website for a freelance graphic designer, from redesign to launch.
+        <a href="#client-work">See the project <Icon name="arrow" className="h-3.5 w-3.5" /></a>
+      </p>
     </section>
   );
 }

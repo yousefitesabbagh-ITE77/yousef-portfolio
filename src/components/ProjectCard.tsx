@@ -78,7 +78,7 @@ function ProjectVisual({ project, onOpenGallery }: { project: Project; onOpenGal
 
 export default function ProjectCard({ project, index, onOpenGallery }: { project: Project; index: number; onOpenGallery: (images: string[], title: string) => void }) {
   return (
-    <article className={`featured-project${project.flagship ? " project-flagship" : ""}`}>
+    <article id={project.id} className={`featured-project${project.flagship ? " project-flagship" : ""}`}>
       <div className={`project-layout ${index % 2 === 1 ? "reverse" : ""}`}>
         <div className="project-visual"><ProjectVisual project={project} onOpenGallery={onOpenGallery} /></div>
         <div className="project-copy">

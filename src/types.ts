@@ -1,4 +1,5 @@
 export type Project = {
+  id?: string;
   title: string;
   eyebrow: string;
   summary: string;
