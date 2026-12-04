@@ -4,7 +4,7 @@ import Icon from "./Icon";
 import profileImage from "../assets/profile.webp";
 import { whatsappLink, resumeUrl } from "../data/site";
 
-const headline = "Product-minded builder who finds the real problem and ships the first version.";
+const headline = "Product-minded builder who finds the real problem, ships the first version, and takes it to market.";
 
 export default function Hero() {
   const reduced = useReducedMotion();
@@ -48,14 +48,14 @@ export default function Hero() {
             ))}
           </h1>
           <motion.div initial={{ opacity: 0, y: reduced ? 0 : 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8, delay: reduced ? 0 : .65 }}>
-            <p className="hero-description">I talk to users, define the MVP and write the requirements, then build it myself in React and TypeScript. From customer conversations to a live product.</p>
+            <p className="hero-description">I talk to users, define the MVP and write the requirements, then ship a working first version fast. Then I plan how it reaches people: positioning, funnel and launch.</p>
             <div className="hero-actions">
               <a href="#projects" className="button-primary">View my work <Icon name="arrow" className="h-3.5 w-3.5 rotate-90" /></a>
               <a href={resumeUrl} download className="button-secondary">Download CV</a>
               <a href={whatsappLink} target="_blank" rel="noreferrer" className="button-secondary">Let&apos;s talk <Icon name="arrow" className="h-3.5 w-3.5" /></a>
             </div>
             <dl className="hero-capabilities">
-              {[["Discovery", "Customer interviews"], ["Scope", "MVP & requirements"], ["Build", "React · TypeScript"], ["Ship", "Live products"]].map(([label, value]) => (
+              {[["Discovery", "Customer interviews"], ["Scope", "MVP & requirements"], ["Build", "Working first version"], ["Launch", "Positioning & go-to-market"]].map(([label, value]) => (
                 <div key={label}><dt>{label}</dt><dd>{value}</dd></div>
               ))}
             </dl>
@@ -66,10 +66,10 @@ export default function Hero() {
           <div className="portrait-frame">
             <div className="portrait-border" aria-hidden="true" />
             <div className="portrait-inside">
-              <img src={profileImage} alt="Yousef Sabbagh" className="portrait-image" width={480} height={570} loading="eager" fetchPriority="high" />
+              <div className="portrait-photo"><img src={profileImage} alt="Yousef Sabbagh" className="portrait-image" width={960} height={960} loading="eager" fetchPriority="high" /></div>
               <div className="portrait-caption">
                 <div><p>Product-minded builder</p><p>Damascus, Syria · Remote-ready</p></div>
-                <Icon name="code" className="h-5 w-5 text-[#86a9e8]" />
+                <Icon name="layers" className="h-5 w-5 text-[#86a9e8]" />
               </div>
             </div>
           </div>

@@ -79,7 +79,9 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible { outline:2px soli
 .portrait-frame { position:relative; padding:1px; background:#6294f544; border-radius:12px; isolation:isolate; overflow:hidden; }
 .portrait-border { position:absolute; inset:-40%; z-index:-1; background:conic-gradient(transparent 30%,#86aef5bb 45%,transparent 60%); animation:border-turn 15s linear infinite; }
 .portrait-inside { position:relative; padding:9px; background:#0c182a; border-radius:11px; overflow:hidden; }
-.portrait-image { width:100%; height:380px; object-fit:cover; object-position:center 38%; border-radius:5px; filter:saturate(.75); }
+.portrait-photo { position:relative; border-radius:5px; overflow:hidden; background:#0c182a; }
+.portrait-photo::after { content:""; position:absolute; inset:0; pointer-events:none; background:linear-gradient(180deg,transparent 58%,#0c182acc 100%),linear-gradient(150deg,#6195ff1f,transparent 45%,#07101f40); }
+.portrait-image { display:block; width:100%; height:400px; object-fit:cover; object-position:44% 0; }
 .portrait-caption { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:18px 7px 9px; }
 .portrait-caption p:first-child { font-family:var(--font-display); font-size:16px; letter-spacing:-.025em; }
 .portrait-caption p:last-child { margin-top:4px; font-size:9px; color:#90a2bb; }
@@ -240,7 +242,7 @@ button:focus-visible,a:focus-visible,[tabindex]:focus-visible { outline:2px soli
   .hero-capabilities { grid-template-columns:repeat(4,1fr); margin-top:30px; gap:10px; }
   .hero-capabilities dd { font-size:9px; }
   .portrait-wrap { max-width:350px; width:100%; justify-self:center; }
-  .portrait-image { height:350px; }
+  .portrait-image { height:360px; }
   .hero-bottom { padding:0 24px 26px; font-size:8px; }
   .hero-kicker { font-size:8px; letter-spacing:.07em; }
   .project-layout { grid-template-columns:1fr; gap:27px; }

@@ -1,6 +1,6 @@
 # Yousef Sabbagh
 
-> Yousef Sabbagh is a product-minded builder and third-year Information Technology Engineering student at the University of Damascus, Syria (2024 – expected 2029). He runs customer discovery, scopes MVPs and writes requirements, then builds them himself in React and TypeScript. He founded Ustazna, a live tutoring marketplace, and built Buildak, which reached the final stage of Syria Build Week 2026.
+> Yousef Sabbagh is a product-minded builder and third-year Information Technology Engineering student at the University of Damascus, Syria (2024 – expected 2029). He runs customer discovery, scopes MVPs and writes requirements, ships a working first version fast, then plans how it reaches people: positioning, funnel and launch. He founded Ustazna, a live tutoring marketplace, and built Buildak, which reached the final stage of Syria Build Week 2026.
 
 - Website: https://yousefsabbagh.me/
 - CV (PDF): https://yousefsabbagh.me/Yousef_Sabbagh_CV.pdf
@@ -27,7 +27,7 @@
 
 ## Training
 
-- Marketing 360°, Syrian Association for AI & Entrepreneurship, 100 hours (August – November 2026), completed, funded by Devista. He applied all 25 assignments to a real company, Devista (from competitor research and funnel planning to handling sales objections), and closed with a full marketing strategy for Devista, presented to a judging panel.
+- Marketing 360°, Syrian Association for AI & Entrepreneurship, 100 hours (August – November 2026), completed and passed (training course certificate issued 22 November 2026), funded by Devista. He applied all 25 assignments to a real company, Devista (from competitor research and funnel planning to handling sales objections), and closed with a full marketing strategy for Devista, presented to a judging panel.
 
 ## Skills
 

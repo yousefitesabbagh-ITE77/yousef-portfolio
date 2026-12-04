@@ -6,7 +6,7 @@ import certificate from "../assets/training/marketing360-certificate.webp";
 import certificateThumb from "../assets/training/marketing360-certificate-thumb.webp";
 
 const photoAlt = "Yousef Sabbagh holding his Marketing 360° certificate with the course trainers";
-const certificateAlt = "Marketing 360° certificate from the Syrian Association for AI & Entrepreneurship, issued 14 November 2026";
+const certificateAlt = "Marketing 360° training course certificate from the Syrian Association for AI & Entrepreneurship, issued 22 November 2026";
 
 export default function Training() {
   const [gallery, setGallery] = useState<Gallery | null>(null);
@@ -41,7 +41,7 @@ export default function Training() {
             <img src={certificateThumb} alt="" width={44} height={64} loading="lazy" />
             <span>
               <span className="block text-sm font-semibold text-white">View certificate</span>
-              <span className="block text-xs text-slate-500">Issued 14 Nov 2026</span>
+              <span className="block text-xs text-slate-500">Issued 22 Nov 2026</span>
             </span>
           </button>
         </div>
