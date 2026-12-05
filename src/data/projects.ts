@@ -41,7 +41,6 @@ export const featuredProjects: Project[] = [
     title: "Ustazna",
     eyebrow: "Tutoring Marketplace · Parents and University Students",
     badges: [
-      { label: "Live product", highlighted: true },
       { label: "Built at Startup Syria Hackathon" },
     ],
     summary:
@@ -53,8 +52,7 @@ export const featuredProjects: Project[] = [
       "Designed trust into the flow: in-person vetting before acceptance, an adult at home for the first lesson, and payment only after the first lesson.",
     ],
     tech: ["Node.js", "Express", "PostgreSQL", "JavaScript"],
-    links: [{ label: "Live site", href: "https://stdhn-aar-d-tfaaly.replit.app/" }],
-    browserUrl: "stdhn-aar-d-tfaaly.replit.app",
+    browserUrl: "Ustazna · Product screens",
     image: ustaznaLanding,
     gallery: [
       ustaznaLanding,
@@ -72,7 +70,6 @@ export const featuredProjects: Project[] = [
     flagship: true,
     badges: [
       { label: "Syria Build Week 2026 · Top 12 Finalist", highlighted: true },
-      { label: "Live product" },
     ],
     summary:
       "A two-sided ordering platform where contractors list the materials and quantities they need, suppliers send competing offers, and contractors buy cash or in installments — with delivery handled by the platform.",
@@ -83,11 +80,7 @@ export const featuredProjects: Project[] = [
       "Selected in the top 12 of 30 participants at Syria Build Week 2026 (Startup Grind Damascus).",
     ],
     tech: ["React", "TypeScript", "PostgreSQL", "Tailwind CSS"],
-    links: [
-      { label: "Contractor app", href: "https://buildak.replit.app/" },
-      { label: "Supplier dashboard", href: "https://buildak-supplier.replit.app/" },
-    ],
-    browserUrl: "buildak.replit.app",
+    browserUrl: "Buildak · Product screens",
     image: buildakLanding,
     gallery: [
       buildakLanding,
